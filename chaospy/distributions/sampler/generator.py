@@ -1,4 +1,5 @@
 """Sample generator."""
+
 import logging
 import numpy
 from . import sequences, latin_hypercube

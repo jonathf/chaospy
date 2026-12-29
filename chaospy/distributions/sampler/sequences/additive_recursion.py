@@ -1,4 +1,5 @@
 """Additive recursion sequence."""
+
 import numpy
 
 

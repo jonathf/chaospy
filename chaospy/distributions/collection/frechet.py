@@ -1,4 +1,5 @@
 """Frechet or Extreme value distribution type 2."""
+
 import numpy
 from scipy import special
 

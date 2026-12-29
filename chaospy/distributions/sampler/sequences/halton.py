@@ -1,4 +1,5 @@
 """Create samples from the Halton sequence."""
+
 import numpy
 
 from .van_der_corput import create_van_der_corput_samples

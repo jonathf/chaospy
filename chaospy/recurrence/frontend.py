@@ -1,4 +1,5 @@
 """Construct recurrence coefficients."""
+
 import numpy
 import chaospy
 

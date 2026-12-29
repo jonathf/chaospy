@@ -1,4 +1,5 @@
 """Discrete uniform probability distribution."""
+
 import numpy
 import chaospy
 

@@ -1,4 +1,5 @@
 """Collection of mathematical operators."""
+
 from .addition import Add
 from .multiply import Multiply
 from .negative import Negative

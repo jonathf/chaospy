@@ -1,4 +1,5 @@
 """Expected value."""
+
 import numpy
 import numpoly
 

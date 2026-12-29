@@ -1,4 +1,5 @@
 """Variance operator."""
+
 import numpy
 import numpoly
 

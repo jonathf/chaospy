@@ -1,4 +1,5 @@
 """Fit a polynomial chaos expansion using linear regression."""
+
 import numpy
 import numpoly
 

@@ -32,6 +32,7 @@ Multivariate samples::
     array([0.001, 0.045, 0.037, 0.   , 0.006, 0.224, 0.184, 0.002, 0.006,
            0.224, 0.184, 0.002, 0.001, 0.045, 0.037, 0.   ])
 """
+
 import numpy
 from scipy.linalg import solve_banded, solve
 import chaospy

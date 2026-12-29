@@ -4,6 +4,7 @@ Generate the quadrature abscissas and weights for simple grid.
 Mostly available to ensure that discrete distributions works along side
 continuous ones.
 """
+
 import numpy
 import chaospy
 

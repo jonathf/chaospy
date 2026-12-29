@@ -1,4 +1,5 @@
 """Collection of descriptive statistics."""
+
 from .expected import E
 from .conditional import E_cond
 from .covariance import Cov

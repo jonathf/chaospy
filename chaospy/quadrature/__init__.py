@@ -1,4 +1,5 @@
 r"""Collection of quadrature methods."""
+
 import logging
 from functools import wraps
 

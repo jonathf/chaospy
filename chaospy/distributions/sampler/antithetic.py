@@ -1,4 +1,5 @@
 """Generate antithetic variables."""
+
 import numpy
 
 

@@ -1,4 +1,5 @@
 """Kumaraswswamy's double bounded distribution."""
+
 import numpy
 from scipy import special
 

@@ -64,6 +64,7 @@ The same formula defined recursively:
     iphi^{n}(u) &= sum_{i=1}^{n} comb(n, i-1) iphi^{n-i}(u) \sigma(u, i, \theta)
   \end{eqnarray}
 """
+
 try:
     from functools import lru_cache
 except ImportError:

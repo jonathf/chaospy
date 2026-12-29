@@ -1,4 +1,5 @@
 """Uniform probability distribution."""
+
 from ..baseclass import SimpleDistribution, LowerUpperDistribution
 
 

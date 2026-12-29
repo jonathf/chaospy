@@ -1,4 +1,5 @@
 """Gauss-Legendre quadrature rule."""
+
 try:
     from functools import lru_cache
 except ImportError:  # pragma: no cover

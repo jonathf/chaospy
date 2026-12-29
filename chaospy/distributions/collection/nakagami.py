@@ -1,4 +1,5 @@
 """Nakagami-m distribution."""
+
 import numpy
 from scipy import special
 

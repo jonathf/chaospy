@@ -1,4 +1,5 @@
 """Smolyak sparse grid constructor."""
+
 from collections import defaultdict
 from itertools import product
 

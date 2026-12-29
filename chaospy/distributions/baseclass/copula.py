@@ -1,4 +1,5 @@
 """Baseclass for all Copulas."""
+
 import numpy
 import chaospy
 

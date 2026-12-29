@@ -1,4 +1,5 @@
 """Logarithm of another distribution."""
+
 import numpy
 import chaospy
 
@@ -52,9 +53,7 @@ class Logn(OperatorDistribution):
         return self._operator(left._get_upper(idx, cache), right)
 
     def _pdf(self, xloc, idx, left, right, cache):
-        return (
-            left._get_pdf(right**xloc, idx, cache) * right**xloc * numpy.log(right)
-        )
+        return left._get_pdf(right**xloc, idx, cache) * right**xloc * numpy.log(right)
 
     def _cdf(self, xloc, idx, left, right, cache):
         return left._get_fwd(right.item(0) ** xloc, idx, cache)

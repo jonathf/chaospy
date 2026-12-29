@@ -1,4 +1,5 @@
 """Fatigue-life distribution."""
+
 import numpy
 from scipy import special
 

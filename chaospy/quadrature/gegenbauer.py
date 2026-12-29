@@ -1,4 +1,5 @@
 """Gauss-Gegenbauer quadrature rule."""
+
 import numpy
 import chaospy
 

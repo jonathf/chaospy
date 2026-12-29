@@ -1,4 +1,5 @@
 """Pareto type 2 distribution."""
+
 from ..baseclass import SimpleDistribution, ShiftScaleDistribution
 
 

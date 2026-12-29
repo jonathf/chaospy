@@ -1,4 +1,5 @@
 """Generate quadrature abscissas and weights for discrete distributions."""
+
 import numpy
 import chaospy
 

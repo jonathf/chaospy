@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Generate the quadrature abscissas and weights in Fejer quadrature."""
+
 import numpy
 import chaospy
 

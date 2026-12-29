@@ -30,5 +30,6 @@ In addition multivariate distributions supported::
 .. _kernel density estimation: \
 https://en.wikipedia.org/wiki/Kernel_density_estimation
 """
+
 from .gaussian import GaussianKDE
 from .mixture import GaussianMixture

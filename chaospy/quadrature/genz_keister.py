@@ -3,6 +3,7 @@ Hermite Genz-Keister quadrature rules
 
 Adapted from John Burkardt's implementation in Matlab
 """
+
 import numpy
 import scipy
 

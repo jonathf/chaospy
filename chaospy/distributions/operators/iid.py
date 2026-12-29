@@ -1,4 +1,5 @@
 """Independent identical distributed vector of random variables."""
+
 from copy import deepcopy
 import numpy
 import chaospy

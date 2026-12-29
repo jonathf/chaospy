@@ -43,6 +43,7 @@ Applying Smolyak sparse grid on Newton-Cotes::
     array([ 0.028,  0.022,  0.028,  0.356,  0.022,  0.356, -0.622,  0.356,
             0.022,  0.356,  0.028,  0.022,  0.028])
 """
+
 from __future__ import division
 
 try:

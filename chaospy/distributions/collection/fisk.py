@@ -1,4 +1,5 @@
 """Fisk or Log-logistic distribution."""
+
 from ..baseclass import SimpleDistribution, ShiftScaleDistribution
 
 

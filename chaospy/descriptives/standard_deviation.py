@@ -1,4 +1,5 @@
 """Standard deviation."""
+
 import numpy
 
 from .variance import Var

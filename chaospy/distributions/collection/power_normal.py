@@ -1,4 +1,5 @@
 """Power normal or Box-Cox distribution."""
+
 import numpy
 from scipy import special
 import chaospy

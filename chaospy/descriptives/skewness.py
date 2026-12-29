@@ -1,4 +1,5 @@
 """Skewness operator."""
+
 import numpy
 import numpoly
 

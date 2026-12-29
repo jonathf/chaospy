@@ -47,6 +47,7 @@ Solution is then just:
 .. math::
     iphi^{(n)}(u) = \rho(u, n, \theta, 1)
 """
+
 try:
     from functools import lru_cache
 except ImportError:

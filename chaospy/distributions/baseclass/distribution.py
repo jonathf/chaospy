@@ -1,4 +1,5 @@
 """Abstract baseclass for all distributions."""
+
 import logging
 import numpy
 

@@ -1,4 +1,5 @@
 """Gaussian Mixture Model."""
+
 import numpy
 
 from .gaussian import GaussianKDE

@@ -1,4 +1,5 @@
 """Exponential Weibull distribution."""
+
 import numpy
 
 from ..baseclass import SimpleDistribution, ShiftScaleDistribution

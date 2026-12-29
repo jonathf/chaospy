@@ -1,4 +1,5 @@
 """Chebyshev-Gauss quadrature rule of the first kind."""
+
 import numpy
 import chaospy
 
