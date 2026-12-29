@@ -40,7 +40,7 @@ dev = [
   "sphinxcontrib-bibtex",
   "black ==26.10.1",
   "pandoc",
-  "pylint ==2.15.5",
+  "pylint ==4.0.9",
   "pydocstyle ==3.0.0",
   "pydata_sphinx_theme",
   "sympy",
