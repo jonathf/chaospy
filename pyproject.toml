@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "chaospy"
-version = "4.3.21"
+dynamic = ["version"]
 license = "MIT"
 license-files = ["LICENSE.txt"]
 description = "Numerical tool for performing uncertainty quantification"
@@ -23,6 +23,12 @@ dependencies = [
   "scipy",
   "setuptools >=40.9.0",
 ]
+
+[tool.setuptools.dynamic]
+version = {file = "chaospy/VERSION"}
+
+[tool.setuptools.package-data]
+chaospy = ["VERSION"]
 
 [project.optional-dependencies]
 dev = [

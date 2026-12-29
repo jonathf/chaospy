@@ -9,6 +9,9 @@ on:
       - master
     tags:
       - '*'
+  schedule:
+    # Monthly, 03:00 UTC on the first day of the month (default branch only)
+    - cron: '0 3 1 * *'
 
 jobs:
   test:
@@ -49,6 +52,16 @@ jobs:
         flags: python
         fail_ci_if_error: true
 
+    - name: Verify clean directory
+      run: git diff --exit-code
+
+    - name: "Set version from git tag"
+      if: startsWith(github.ref, 'refs/tags/')
+      run: |
+        # git tag is the source of truth; strip optional leading "v"
+        echo "${GITHUB_REF_NAME#v}" > chaospy/VERSION
+        cat chaospy/VERSION
+
     - name: "Build Wheels"
       run: python -m build
 
@@ -58,5 +71,3 @@ jobs:
         user: __token__
         password: ${{ secrets.pypi_password }}
 
-    - name: Verify clean directory
-      run: git diff --exit-code
