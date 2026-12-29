@@ -55,7 +55,7 @@ def create_sobol_samples(order, dim, seed=1):
         order (int):
             Number of unique samples to generate.
         dim (int):
-            Number of spacial dimensions. Must satisfy ``0 < dim < 1111``.
+            Number of spatial dimensions. Must satisfy ``0 < dim < 1111``.
         seed (int):
             Starting seed. Non-positive values are treated as 1. If omitted,
             consecutive samples are used.

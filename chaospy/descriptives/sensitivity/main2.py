@@ -79,7 +79,7 @@ def SecondOrderSobol(
             The polynomial expansion used as basis when creating a chaos
             expansion.
         coefficients (numpy.ndarray):
-            The Fourier coefficients generated whent fitting the chaos
+            The Fourier coefficients generated when fitting the chaos
             expansion. Typically retrieved by passing ``retall=True`` to
             ``chaospy.fit_regression`` or ``chaospy.fit_quadrature``.
 

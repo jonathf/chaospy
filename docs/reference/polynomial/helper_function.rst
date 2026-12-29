@@ -42,7 +42,7 @@ Array creation
    zeros
    zeros_like
 
-Arithmetics
+Arithmetic
 ~~~~~~~~~~~
 
 .. autosummary::

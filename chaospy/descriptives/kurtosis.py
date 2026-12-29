@@ -12,7 +12,7 @@ def Kurt(poly, dist=None, fisher=True, **kws):
     """
     The forth order statistical moment Kurtosis.
 
-    Element by element 4rd order statistics of a distribution or polynomial.
+    Element by element 4th order statistics of a distribution or polynomial.
 
     Args:
         poly (numpoly.ndpoly, Distribution):

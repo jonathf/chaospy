@@ -1,5 +1,5 @@
 """
-Create all primes bellow a certain threshold.
+Create all primes below a certain threshold.
 
 Examples::
 

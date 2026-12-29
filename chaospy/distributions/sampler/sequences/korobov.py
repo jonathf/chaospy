@@ -27,7 +27,7 @@ def create_korobov_samples(order, dim, base=17797):
 
     Args:
         order (int):
-            The order of the Korobov latice. Defines the number of
+            The order of the Korobov lattice. Defines the number of
             samples.
         dim (int):
             The number of dimensions in the output.

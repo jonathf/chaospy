@@ -18,7 +18,7 @@ class CopulaDistribution(Distribution):
                 The copula wrapper `[0,1]^D \into [0,1]^D`.
 
         """
-        assert len(dist) == len(trans), "Copula length missmatch"
+        assert len(dist) == len(trans), "Copula length mismatch"
         accumulant = set()
         dependencies = [deps.copy() for deps in dist._dependencies]
         for idx, _ in sorted(enumerate(trans._dependencies), key=lambda x: len(x[1])):

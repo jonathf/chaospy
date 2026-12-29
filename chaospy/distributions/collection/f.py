@@ -54,9 +54,9 @@ class F(ShiftScaleDistribution):
 
     Args:
         n (float, Distribution):
-            Degres of freedom for numerator
+            Degrees of freedom for numerator
         m (float, Distribution):
-            Degres of freedom for denominator
+            Degrees of freedom for denominator
         nc (float, Distribution):
             Non-centrality parameter
         scale (float, Distribution):

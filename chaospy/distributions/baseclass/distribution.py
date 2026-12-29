@@ -287,7 +287,7 @@ class Distribution(object):
             q_data = numpy.prod(q_data, 0)
         return q_data
 
-    def inv(self, q_data, max_iterations=100, tollerance=1e-5):
+    def inv(self, q_data, max_iterations=100, telerance=1e-5):
         """
         Inverse Rosenblatt transformation.
 
@@ -303,7 +303,7 @@ class Distribution(object):
             max_iterations (int):
                 If approximation is used, this sets the maximum number of
                 allowed iterations in the Newton-Raphson algorithm.
-            tollerance (float):
+            telerance (float):
                 If approximation is used, this set the error tolerance level
                 required to define a sample as converged.
 
@@ -377,7 +377,7 @@ class Distribution(object):
     def _ppf(self, xloc, **kwargs):
         raise chaospy.UnsupportedFeature("%s: does not support analytical ppf." % self)
 
-    def ppf(self, q_data, max_iterations=100, tollerance=1e-5):
+    def ppf(self, q_data, max_iterations=100, telerance=1e-5):
         """
         Point percentile function.
 
@@ -393,7 +393,7 @@ class Distribution(object):
             max_iterations (int):
                 If approximation is used, this sets the maximum number of
                 allowed iterations in the Newton-Raphson algorithm.
-            tollerance (float):
+            telerance (float):
                 If approximation is used, this set the error tolerance level
                 required to define a sample as converged.
 
@@ -407,7 +407,7 @@ class Distribution(object):
         return self.inv(
             q_data,
             max_iterations=max_iterations,
-            tollerance=tollerance,
+            telerance=telerance,
         )
 
     def pdf(self, x_data, decompose=False, allow_approx=True, step_size=1e-7):

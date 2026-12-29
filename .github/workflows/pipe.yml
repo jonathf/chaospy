@@ -40,15 +40,15 @@ jobs:
 
     - name: "Run Tests"
       run: |
-        coverage run -m pytest --doctest-modules chaospy/ tests/ README.rst
-        coverage xml coverage.xml
+        coverage run --source=chaospy -m pytest --doctest-modules chaospy/ tests/ README.rst
+        coverage xml -o coverage.xml
 
     - name: "Check formatting"
       run: |
         black --check chaospy/
 
     - name: "Upload python coverage"
-      uses: codecov/codecov-action@v2
+      uses: codecov/codecov-action@v5
       with:
         token: ${{ secrets.codecov_token }}
         files: coverage.xml
