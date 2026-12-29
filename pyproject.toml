@@ -15,18 +15,17 @@ classifiers = [
         "Natural Language :: English",
 ]
 
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 dependencies = [
   "numpy >=1.20",
   "numpoly >=1.2.12",
   "scipy",
   "setuptools >=40.9.0",
-  "importlib-metadata; python_version<'3.10'",
 ]
 
 [project.optional-dependencies]
 dev = [
-  "openturns==1.23",
+  "openturns==1.28",
   "scikit-learn",
   "gstools",
   "jupyter",
