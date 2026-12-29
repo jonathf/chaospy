@@ -37,7 +37,7 @@ dev = [
   "pandoc",
   "pylint ==2.15.5",
   "pydocstyle ==3.0.0",
-  "pydata_sphinx_theme ==0.11.0",
+  "pydata_sphinx_theme",
   "sympy",
   "pytest",
   "pytest-cov",
