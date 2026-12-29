@@ -1,4 +1,5 @@
 """Double Weibull distribution."""
+
 import numpy
 from scipy import special
 

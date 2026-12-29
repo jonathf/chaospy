@@ -1,4 +1,5 @@
 """Generalized exponential distribution."""
+
 import numpy
 from scipy import special
 import chaospy

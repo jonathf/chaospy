@@ -1,4 +1,5 @@
 """Spearman's correlation coefficient."""
+
 import numpy
 from scipy.stats import spearmanr
 

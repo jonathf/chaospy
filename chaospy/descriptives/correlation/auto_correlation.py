@@ -1,4 +1,5 @@
 """Auto correlation function."""
+
 import numpy
 
 from .pearson import Corr

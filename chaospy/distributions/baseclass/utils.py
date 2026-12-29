@@ -1,4 +1,5 @@
 """Distribution utility functions."""
+
 from weakref import WeakValueDictionary
 from itertools import permutations
 

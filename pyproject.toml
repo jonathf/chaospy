@@ -38,7 +38,7 @@ dev = [
   "matplotlib",
   "nbsphinx",
   "sphinxcontrib-bibtex",
-  "black ==22.10.0",
+  "black ==26.10.1",
   "pandoc",
   "pylint ==2.15.5",
   "pydocstyle ==3.0.0",

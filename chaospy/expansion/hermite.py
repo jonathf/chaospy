@@ -1,4 +1,5 @@
 """Hermite orthogonal polynomial expansion."""
+
 import numpy
 import chaospy
 

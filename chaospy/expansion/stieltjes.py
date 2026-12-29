@@ -52,6 +52,7 @@ Stieltjes otherwise.
 .. _paper by Gautschi: https://www.ams.org/journals/mcom/1968-22-102/S0025-5718-1968-0228171-0/
 .. _paper by Golub and Welsch: https://web.stanford.edu/class/cme335/spr11/S0025-5718-69-99647-1.pdf
 """
+
 import logging
 
 import numpy

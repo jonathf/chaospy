@@ -1,4 +1,5 @@
 """Cauchy distribution."""
+
 import numpy
 
 from ..baseclass import SimpleDistribution, ShiftScaleDistribution

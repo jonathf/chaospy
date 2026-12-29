@@ -1,4 +1,5 @@
 """Hyperbolic secant distribution."""
+
 import numpy
 from scipy import special
 

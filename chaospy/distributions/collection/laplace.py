@@ -1,4 +1,5 @@
 """Laplace Probability Distribution."""
+
 import numpy
 from scipy import special
 import chaospy

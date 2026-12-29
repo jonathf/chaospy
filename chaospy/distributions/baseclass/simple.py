@@ -1,4 +1,5 @@
 """Distribution for the core probability distribution."""
+
 import itertools
 import numpy
 import chaospy

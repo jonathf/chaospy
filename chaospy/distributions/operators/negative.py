@@ -24,6 +24,7 @@ Invert sign of a distribution::
            [ 0.0833,  0.0667,  0.0643]])
 
 """
+
 import numpy
 
 from ..baseclass import Distribution, OperatorDistribution

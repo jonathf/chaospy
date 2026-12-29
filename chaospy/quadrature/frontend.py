@@ -1,4 +1,5 @@
 """Numerical quadrature node and weight generator."""
+
 import logging
 import numpy
 import chaospy

@@ -1,4 +1,5 @@
 r"""Collection of polynomial expansion constructors."""
+
 import logging
 from functools import wraps
 

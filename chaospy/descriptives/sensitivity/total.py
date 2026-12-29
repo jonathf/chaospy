@@ -1,4 +1,5 @@
 """Total Sobol sensitivity index."""
+
 import numpy
 import numpoly
 

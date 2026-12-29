@@ -1,4 +1,5 @@
 """Create samples from the Hammersley set."""
+
 import numpy
 
 from .halton import create_halton_samples

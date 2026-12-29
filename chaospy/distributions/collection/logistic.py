@@ -1,4 +1,5 @@
 """Generalized logistic type 1 distribution."""
+
 import numpy
 
 from ..baseclass import SimpleDistribution, ShiftScaleDistribution

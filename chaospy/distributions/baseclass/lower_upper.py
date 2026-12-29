@@ -1,4 +1,5 @@
 """Lower-Upper transformation."""
+
 import numpy
 from scipy.special import comb
 import numpoly
@@ -37,7 +38,11 @@ class LowerUpperDistribution(Distribution):
             repr_args = dist._repr_args[:]
         repr_args += chaospy.format_repr_kwargs(lower=(lower, 0), upper=(upper, 1))
 
-        dependencies, parameters, rotation, = chaospy.declare_dependencies(
+        (
+            dependencies,
+            parameters,
+            rotation,
+        ) = chaospy.declare_dependencies(
             distribution=self,
             parameters=dict(lower=lower, upper=upper),
             is_operator=True,

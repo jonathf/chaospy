@@ -1,4 +1,5 @@
 """Power operator."""
+
 import numpy
 import chaospy
 

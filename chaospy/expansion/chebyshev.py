@@ -1,4 +1,5 @@
 """Chebyshev polynomials of the first kind."""
+
 import numpy
 import chaospy
 

@@ -1,4 +1,5 @@
 """Generalized half-logistic distribution."""
+
 import numpy
 from scipy import special
 

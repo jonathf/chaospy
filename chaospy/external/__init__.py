@@ -5,4 +5,5 @@ in tandem, the best approach, if possible, is to use both at the same time. To
 make such an approach more feasible, some compatibility wrappers exists
 allowing for using components from other projects as part of ``chaospy``.
 """
+
 from .scipy_stats import ScipyStatsDist

@@ -1,4 +1,5 @@
 """Bradford distribution."""
+
 import numpy
 
 from ..baseclass import SimpleDistribution, LowerUpperDistribution

@@ -1,4 +1,5 @@
 """Gumbel or Log-Weibull distribution."""
+
 import numpy
 
 from ..baseclass import SimpleDistribution, ShiftScaleDistribution

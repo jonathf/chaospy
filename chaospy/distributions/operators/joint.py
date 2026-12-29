@@ -1,4 +1,5 @@
 """Joint random variable."""
+
 import logging
 import numpy
 import chaospy

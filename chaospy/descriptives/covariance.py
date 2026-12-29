@@ -1,4 +1,5 @@
 """Covariance matrix."""
+
 import numpy
 import numpoly
 

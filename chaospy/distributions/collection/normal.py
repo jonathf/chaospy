@@ -1,4 +1,5 @@
 """Normal (Gaussian) probability distribution."""
+
 import numpy
 from scipy import special
 

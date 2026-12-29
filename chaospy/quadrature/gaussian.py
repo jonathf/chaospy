@@ -1,4 +1,5 @@
 r"""Create Gaussian quadrature nodes and weights."""
+
 import chaospy
 
 from .utils import combine_quadrature

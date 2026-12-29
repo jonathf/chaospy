@@ -51,6 +51,7 @@ However, a fixed point at 0 is not allowed::
         ...
     numpy.linalg.LinAlgError: Illegal Radau fixed point: 0.0
 """
+
 import numpy
 import scipy.linalg
 import chaospy

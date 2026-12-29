@@ -1,4 +1,5 @@
 """Nataf (normal) copula."""
+
 import numpy
 from scipy import special
 import chaospy

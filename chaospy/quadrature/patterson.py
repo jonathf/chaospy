@@ -15,6 +15,7 @@ With increasing order::
     [[-0.77  0.    0.77]] [0.17 0.67 0.17]
     [[-0.96 -0.77 -0.43  0.    0.43  0.77  0.96]] [0.01 0.08 0.24 0.34 0.24 0.08 0.01]
 """
+
 try:
     from functools import lru_cache
 except ImportError:  # pragma: no cover

@@ -1,4 +1,5 @@
 """Pearson's correlation matrix."""
+
 import numpy
 from scipy.stats import spearmanr
 import numpoly

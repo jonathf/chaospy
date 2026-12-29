@@ -1,4 +1,5 @@
 """Kurtosis operator."""
+
 import numpy
 import numpoly
 

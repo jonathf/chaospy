@@ -80,6 +80,7 @@ Inverse transformations::
     array([[-2.99 , -2.5  , -2.01 ],
            [ 2.691,  1.25 ,  0.201]])
 """
+
 import numpy
 import chaospy
 

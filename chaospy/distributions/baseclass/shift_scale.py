@@ -1,4 +1,5 @@
 """Shift-Scale transformation"""
+
 import numpy
 from scipy.special import comb
 import numpoly
@@ -45,9 +46,9 @@ class ShiftScaleDistribution(Distribution):
             except (TypeError, ValueError):
                 scale_values = None
             if scale_values is not None:
-                assert numpy.all(scale_values > 0), (
-                    "condition not satisfied: `scale > 0`"
-                )
+                assert numpy.all(
+                    scale_values > 0
+                ), "condition not satisfied: `scale > 0`"
         if repr_args is None:
             repr_args = dist._repr_args[:]
         repr_args += chaospy.format_repr_kwargs(scale=(scale, 1))
@@ -87,9 +88,9 @@ class ShiftScaleDistribution(Distribution):
         elif idx is not None and len(scale) > 1:
             scale = scale[idx]
         assert not isinstance(scale, Distribution), scale
-        assert numpy.all(numpy.asarray(scale, dtype=float) > 0), (
-            "condition not satisfied: `scale > 0`"
-        )
+        assert numpy.all(
+            numpy.asarray(scale, dtype=float) > 0
+        ), "condition not satisfied: `scale > 0`"
 
         assert not assert_numerical or not (
             isinstance(shift, Distribution) or isinstance(scale, Distribution)

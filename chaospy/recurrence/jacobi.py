@@ -1,4 +1,5 @@
 """Convert three terms recurrence coefficients into quadrature rules."""
+
 import numpy
 import scipy.linalg
 

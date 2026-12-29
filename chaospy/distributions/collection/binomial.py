@@ -1,4 +1,5 @@
 """Binomial probability distribution."""
+
 from functools import wraps
 import numpy
 from scipy import special
@@ -38,9 +39,7 @@ class binomial(SimpleDistribution):
 
     def _pdf(self, x_data, size, prob):
         x_data = numpy.round(x_data)
-        return (
-            special.comb(size, x_data) * prob**x_data * (1 - prob) ** (size - x_data)
-        )
+        return special.comb(size, x_data) * prob**x_data * (1 - prob) ** (size - x_data)
 
     def _lower(self, size, prob):
         return -0.5 + 1e-10

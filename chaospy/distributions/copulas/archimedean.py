@@ -52,6 +52,7 @@ It has the convenient property:
 .. math::
     \sigma'(r, n, \theta) = \prod_{d=0}^{n}(-1/\theta-d)*r^{-1/theta-n-1} = \sigma(r, n+1, \theta)
 """
+
 import numpy
 import chaospy
 

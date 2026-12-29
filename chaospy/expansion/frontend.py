@@ -1,4 +1,5 @@
 """Frontend function for generating polynomial expansions."""
+
 from .stieltjes import stieltjes
 from .cholesky import cholesky
 from .gram_schmidt import gram_schmidt
@@ -27,7 +28,7 @@ def generate_expansion(
     graded=True,
     reverse=True,
     cross_truncation=1.0,
-    **kws
+    **kws,
 ):
     """
     Create orthogonal polynomial expansion.
@@ -109,5 +110,5 @@ def generate_expansion(
         graded=graded,
         reverse=reverse,
         cross_truncation=cross_truncation,
-        **kws
+        **kws,
     )

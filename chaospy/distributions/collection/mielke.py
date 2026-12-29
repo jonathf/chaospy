@@ -1,4 +1,5 @@
 """Mielke's beta-kappa distribution."""
+
 import numpy
 from scipy import special
 

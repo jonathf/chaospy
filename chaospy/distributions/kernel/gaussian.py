@@ -1,4 +1,5 @@
 """Gaussian kernel density estimation."""
+
 import numpy
 from scipy import special
 

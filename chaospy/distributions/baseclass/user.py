@@ -1,4 +1,5 @@
 """Distribution with user-provided methods."""
+
 import numpy
 import chaospy
 

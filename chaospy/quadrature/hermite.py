@@ -1,4 +1,5 @@
 """Gauss-Hermite quadrature rule."""
+
 import numpy
 import chaospy
 

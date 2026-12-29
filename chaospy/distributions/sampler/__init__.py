@@ -1,4 +1,5 @@
 """Collection of variance reduction techniques."""
+
 from .generator import generate_samples
 
 from .sequences import *  # pylint: disable=wildcard-import

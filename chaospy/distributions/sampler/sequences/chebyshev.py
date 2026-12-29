@@ -41,6 +41,7 @@ Multivariate usage::
            [0.25, 0.75, 0.25, 0.75]])
 
 """
+
 import numpy
 
 import chaospy

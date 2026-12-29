@@ -1,4 +1,5 @@
 """Generate the quadrature nodes and weights in Clenshaw-Curtis quadrature."""
+
 try:
     from functools import lru_cache
 except ImportError:  # pragma: no coverage

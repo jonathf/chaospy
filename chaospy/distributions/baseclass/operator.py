@@ -1,4 +1,5 @@
 """Operator transformation."""
+
 import numpy
 import chaospy
 

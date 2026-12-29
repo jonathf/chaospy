@@ -1,4 +1,5 @@
 """Multivariate Normal Distribution."""
+
 import logging
 import numpy
 from scipy import special

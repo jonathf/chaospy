@@ -21,6 +21,7 @@ The first few orders::
     4 [[0.027 0.11  0.4   0.6   0.787]] [-0.047  0.298  0.499  0.146  0.103]
 
 """
+
 import numpy
 from scipy.optimize import fminbound
 import chaospy

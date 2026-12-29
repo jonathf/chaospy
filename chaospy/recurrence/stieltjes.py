@@ -1,4 +1,5 @@
 """Discretized Stieltjes' method."""
+
 import numpy
 import numpoly
 import chaospy

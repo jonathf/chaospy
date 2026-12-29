@@ -26,6 +26,7 @@ This distribution then behaves as a normal ``chaospy`` distribution::
 
 Currently the wrapper is limited to only support univariate distributions.
 """
+
 import numpy
 from scipy.stats._distn_infrastructure import rv_frozen
 

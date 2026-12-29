@@ -1,4 +1,5 @@
 """Triangle probability distribution."""
+
 import numpy
 
 from ..baseclass import SimpleDistribution, LowerUpperDistribution

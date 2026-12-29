@@ -1,4 +1,5 @@
 """Baseclass for all conditional distributions."""
+
 import numpy
 import chaospy
 

@@ -1,4 +1,5 @@
 """Generalized Gauss-Laguerre quadrature rule."""
+
 import numpy
 from scipy.special import gamma
 import chaospy
