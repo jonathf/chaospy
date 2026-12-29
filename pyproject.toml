@@ -4,8 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "chaospy"
-version = "4.3.21"
-license = {text = "MIT license"}
+dynamic = ["version"]
+license = "MIT"
+license-files = ["LICENSE.txt"]
 description = "Numerical tool for performing uncertainty quantification"
 readme = "README.rst"
 classifiers = [
@@ -15,18 +16,22 @@ classifiers = [
         "Natural Language :: English",
 ]
 
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 dependencies = [
   "numpy >=1.20",
   "numpoly >=1.2.12",
   "scipy",
   "setuptools >=40.9.0",
-  "importlib-metadata; python_version<'3.10'",
 ]
+
+[tool.setuptools.dynamic]
+version = {file = "chaospy/VERSION"}
+
+[tool.setuptools.package-data]
+chaospy = ["VERSION"]
 
 [project.optional-dependencies]
 dev = [
-  "openturns==1.23",
   "scikit-learn",
   "gstools",
   "jupyter",
@@ -37,7 +42,7 @@ dev = [
   "pandoc",
   "pylint ==2.15.5",
   "pydocstyle ==3.0.0",
-  "pydata_sphinx_theme ==0.11.0",
+  "pydata_sphinx_theme",
   "sympy",
   "pytest",
   "pytest-cov",

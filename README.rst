@@ -46,8 +46,7 @@ placed on the following:
 * Ensure that ``chaospy`` integrates well with a wide array of other
   projects, including `numpy <https://numpy.org/>`, `scipy
   <https://scipy.org/>`, `scikit-learn <https://scikit-learn.org>`,
-  `statsmodels <https://statsmodels.org/>`, `openturns
-  <https://openturns.org/>`, and `gstools
+  `statsmodels <https://statsmodels.org/>`, and `gstools
   <https://geostat-framework.org/>`, among others.
 * Contribute all code as open source to the community.
 

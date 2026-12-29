@@ -28,8 +28,7 @@ are not so well established. To do this, emphasis is put on the following:
 * Make sure that ``chaospy`` plays nice with a large set of other
   similar projects. This includes `numpy <https://numpy.org/>`_, `scipy
   <https://scipy.org/>`_, `scikit-learn <https://scikit-learn.org>`_,
-  `statsmodels <https://statsmodels.org/>`_, `openturns
-  <https://openturns.org/>`_, and `gstools <https://geostat-framework.org/>`_
+  `statsmodels <https://statsmodels.org/>`_, and `gstools <https://geostat-framework.org/>`_
   to mention a few.
 * Contribute all code to the community open source.
 

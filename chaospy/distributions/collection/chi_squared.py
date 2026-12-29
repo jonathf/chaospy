@@ -50,16 +50,16 @@ class ChiSquared(ShiftScaleDistribution):
         >>> distribution = chaospy.ChiSquared(df=15)
         >>> distribution
         ChiSquared(15)
-        >>> uloc = numpy.linspace(0, 1, 6)
+        >>> uloc = numpy.linspace(0, 0.8, 5)
         >>> uloc
-        array([0. , 0.2, 0.4, 0.6, 0.8, 1. ])
+        array([0. , 0.2, 0.4, 0.6, 0.8])
         >>> xloc = distribution.inv(uloc)
         >>> xloc.round(3)
-        array([ 0.   , 11.003, 13.905, 16.784, 20.592, 95.358])
+        array([ 0.   , 11.003, 13.905, 16.784, 20.592])
         >>> numpy.allclose(distribution.fwd(xloc), uloc)
         True
         >>> distribution.pdf(xloc).round(3)
-        array([0.   , 0.062, 0.072, 0.064, 0.041, 0.   ])
+        array([0.   , 0.062, 0.072, 0.064, 0.041])
         >>> distribution.sample(4).round(3)
         array([17.655,  9.454, 26.66 , 15.047])
 

@@ -47,7 +47,6 @@ html_theme_options = {
     "collapse_navigation": True,
     "external_links":
         [{"name": "Github", "url": "https://github.com/jonathf/chaospy"}],
-    "footer_items": ["sphinx-version.html"],
     "navbar_align": "left",
     "navbar_end": ["search-field.html"],
     "navigation_depth": 2,
@@ -75,6 +74,5 @@ intersphinx_mapping = {
     'numpy': ('https://numpy.org/doc/stable/', None),
     'scipy': ('https://docs.scipy.org/doc/scipy/reference', None),
     'numpoly': ('https://numpoly.readthedocs.io/en/master/', None),
-    'openturns': ('https://openturns.github.io/openturns/master/', None),
     'scikit-learn': ('https://scikit-learn.org/stable/', None),
 }
