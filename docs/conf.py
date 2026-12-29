@@ -74,6 +74,5 @@ intersphinx_mapping = {
     'numpy': ('https://numpy.org/doc/stable/', None),
     'scipy': ('https://docs.scipy.org/doc/scipy/reference', None),
     'numpoly': ('https://numpoly.readthedocs.io/en/master/', None),
-    'openturns': ('https://openturns.github.io/openturns/master/', None),
     'scikit-learn': ('https://scikit-learn.org/stable/', None),
 }

@@ -26,7 +26,6 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-  "openturns==1.28",
   "scikit-learn",
   "gstools",
   "jupyter",
