@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "chaospy"
 version = "4.3.21"
-license = "MIT license"
+license = "MIT"
 license-files = ["LICENSE.txt"]
 description = "Numerical tool for performing uncertainty quantification"
 readme = "README.rst"
