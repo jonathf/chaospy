@@ -3,10 +3,10 @@
    :width: 200 px
    :align: center
 
-|circleci| |codecov| |readthedocs| |downloads| |pypi|
+|build| |codecov| |readthedocs| |downloads| |pypi|
 
-.. |circleci| image:: https://img.shields.io/circleci/build/github/jonathf/chaospy/master
-    :target: https://circleci.com/gh/jonathf/chaospy/tree/master
+.. |build| image:: https://img.shields.io/github/actions/workflow/status/jonathf/chaospy/pipe.yml?branch=master
+    :target: https://github.com/jonathf/chaospy/actions/workflows/pipe.yml?query=branch%3Amaster
 .. |codecov| image:: https://img.shields.io/codecov/c/github/jonathf/chaospy
     :target: https://codecov.io/gh/jonathf/chaospy
 .. |readthedocs| image:: https://img.shields.io/readthedocs/chaospy
@@ -37,17 +37,17 @@ foundry for experimenting with new, emerging problems. Emphasis is
 placed on the following:
 
 * Focus on an easy-to-use interface that embraces the `pythonic code
-  style <https://docs.python-guide.org/writing/style/>`.
+  style <https://docs.python-guide.org/writing/style/>`_.
 * Ensure the code is "composable," meaning it's designed so that users
   can easily and effectively modify parts of the code with their own
   solutions.
 * Strive to support a broad range of methods for uncertainty
   quantification where it makes sense to use ``chaospy``.
 * Ensure that ``chaospy`` integrates well with a wide array of other
-  projects, including `numpy <https://numpy.org/>`, `scipy
-  <https://scipy.org/>`, `scikit-learn <https://scikit-learn.org>`,
-  `statsmodels <https://statsmodels.org/>`, and `gstools
-  <https://geostat-framework.org/>`, among others.
+  projects, including `numpy <https://numpy.org/>`_, `scipy
+  <https://scipy.org/>`_, `scikit-learn <https://scikit-learn.org>`_,
+  `statsmodels <https://statsmodels.org/>`_, and `gstools
+  <https://geostat-framework.org/>`_, among others.
 * Contribute all code as open source to the community.
 
 Installation
