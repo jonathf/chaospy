@@ -278,9 +278,8 @@ class PERT(Beta):
     """
 
     def __init__(self, lower, mode, upper, gamma=4):
-        mu = (lower + 4 * mode + upper) / 6.0
-        alpha = 1 + gamma * (mu - lower) / (upper - lower)
-        beta = 1 + gamma * (upper - mu) / (upper - lower)
+        alpha = 1 + gamma * (mode - lower) / (upper - lower)
+        beta = 1 + gamma * (upper - mode) / (upper - lower)
         LowerUpperDistribution.__init__(
             self,
             dist=beta_(alpha, beta),
